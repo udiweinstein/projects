@@ -33,7 +33,8 @@ h2{font-family:Rubik,sans-serif;font-weight:800;font-size:32px;margin:56px 0 24p
 .win{background:var(--white);border:2px solid var(--ink);border-radius:12px;box-shadow:10px 10px 0 var(--ink);overflow:hidden;direction:ltr}
 .win .bar{display:flex;gap:7px;padding:10px 14px;border-bottom:2px solid var(--ink);background:var(--paper)}
 .win .bar i{width:11px;height:11px;border-radius:50%;border:2px solid var(--ink)}
-.win img,.win svg{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover}
+.win svg{display:block;width:100%;height:auto;aspect-ratio:16/10}
+.win img{display:block;width:100%;height:auto;background:#000}
 .feature h3{font-family:Rubik,sans-serif;font-weight:800;font-size:clamp(34px,5vw,56px);line-height:1.05;direction:rtl}
 .feature h3 span{direction:ltr;unicode-bidi:isolate}
 .feature p{margin:16px 0 20px;color:var(--ink2)}
@@ -76,7 +77,7 @@ footer{padding:40px 0 64px;color:var(--ink2);font-size:15px}
   <h2 id="more-h">עוד פרויקטים</h2>
   <section id="more" class="grid" aria-labelledby="more-h"></section>
 </main>
-<footer>כדי להחליף צילום מסך: מלאו את השדה shot ברשימת הפרויקטים בקוד העמוד. כדי להוסיף הורדה: מלאו את השדה url.</footer>
+<footer></footer>
 </div>
 
 <script>
@@ -84,7 +85,7 @@ footer{padding:40px 0 64px;color:var(--ink2);font-size:15px}
 const P = [
  {n:"Classic Paint",star:1,h:228,pf:["Mac"],tags:["חינמי","קוד פתוח","Apple Silicon + Intel"],
   d:"תוכנת ציור למק בסגנון MS Paint הישן: כל הכלים הקלאסיים, בתוספת הסרת רקע ומחיקה חכמה של אובייקטים מתמונה.",
-  repo:"https://github.com/udiweinstein/ClassicPaint",url:"https://github.com/udiweinstein/ClassicPaint/releases/latest",shot:""},
+  repo:"https://github.com/udiweinstein/ClassicPaint",url:"https://github.com/udiweinstein/ClassicPaint/releases/latest",shot:"img/classic-paint.png"},
  {n:"פרויקט C#",star:1,h:150,pf:["Windows"],tags:["C#"],
   d:"הפרויקט שנכתב ב-C#. עדיין צריך למצוא לו שם אחר, כדי שלא ייקרא על שם השפה.",
   repo:"",url:"",shot:"",note:"שם זמני. מחכה לשם חדש."},
@@ -93,13 +94,13 @@ const P = [
   repo:"https://github.com/udiweinstein/360-Reframer",url:"https://github.com/udiweinstein/360-Reframer/releases/latest",shot:""},
  {n:"YANC",star:1,h:20,pf:["Apple II","Mac"],tags:["Apple IIc","ProDOS","גם ל-Mac"],
   d:"מנהל קבצים בסגנון Norton Commander ל-Apple IIc, בתצוגה של 80 עמודות. יש גם YANC ל-Mac לניהול דיסקים וירטואליים.",
-  repo:"https://github.com/udiweinstein/YANC",url:"https://github.com/udiweinstein/YANC/releases/latest",shot:"",
+  repo:"https://github.com/udiweinstein/YANC",url:"https://github.com/udiweinstein/YANC/releases/latest",shot:"img/yanc.png",
   extra:{t:"YANC ל-Mac",repo:"https://github.com/udiweinstein/yancformac",url:"https://github.com/udiweinstein/yancformac/releases/latest"}},
  {n:"FixHebrewPaste",star:1,h:172,pf:["Mac"],tags:["חינמי","שורת התפריטים","OCR"],
   d:"מתקנת בלחיצה אחת עברית ואנגלית מעורבות בהדבקה ל-PowerPoint, ומהפכת צילום מסך לטקסט.",
-  repo:"https://github.com/udiweinstein/FixHebrewPaste",url:"https://github.com/udiweinstein/FixHebrewPaste/releases/latest",shot:""},
+  repo:"https://github.com/udiweinstein/FixHebrewPaste",url:"https://github.com/udiweinstein/FixHebrewPaste/releases/latest",shot:"img/fix-hebrew-paste.png"},
 
- {n:"Hebrew-RTL-Fix",h:290,pf:["דפדפן"],d:"תוסף שמיישר לימין תשובות בעברית ב-ChatGPT, ב-Gemini וב-Claude.",repo:"https://github.com/udiweinstein/Hebrew-RTL-Fix",url:"https://github.com/udiweinstein/Hebrew-RTL-Fix"},
+ {n:"Hebrew-RTL-Fix",h:290,pf:["דפדפן"],d:"תוסף שמיישר לימין תשובות בעברית ב-ChatGPT, ב-Gemini וב-Claude.",repo:"https://github.com/udiweinstein/Hebrew-RTL-Fix",url:"https://github.com/udiweinstein/Hebrew-RTL-Fix",shot:"img/hebrew-rtl-fix.png"},
  {n:"ReframeLite",h:200,pf:["Android"],d:"גרסת אנדרואיד רזה לווידאו 360°: תמיד לאורך, סימון התחלה וסוף, מעקב וייצוא.",repo:"https://github.com/udiweinstein/ReframeLite",url:"https://github.com/udiweinstein/ReframeLite/releases/latest/download/ReframeLite.apk"},
  {n:"FlickKick",h:120,pf:["Android"],d:"משחק בעיטות לשער בהצלפת אצבע, עם מעקב ידיים במצלמה.",repo:"https://github.com/udiweinstein/FlickKick",url:"https://github.com/udiweinstein/FlickKick/releases/latest"},
  {n:"TanBalance",h:340,pf:["Android"],d:"אפליקציית דיקור: גוף תלת-ממדי, נוגעים בנקודת הכאב ומקבלים הצעות לפי שיטת ד״ר טאן.",repo:"https://github.com/udiweinstein/TanBalance",url:"https://github.com/udiweinstein/TanBalance/releases/latest"},
