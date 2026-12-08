@@ -101,6 +101,7 @@ const P = [
   repo:"https://github.com/udiweinstein/FixHebrewPaste",url:"https://github.com/udiweinstein/FixHebrewPaste/releases/latest",shot:"img/fix-hebrew-paste.png"},
 
  {n:"Hebrew-RTL-Fix",h:290,pf:["דפדפן"],d:"תוסף שמיישר לימין תשובות בעברית ב-ChatGPT, ב-Gemini וב-Claude.",repo:"https://github.com/udiweinstein/Hebrew-RTL-Fix",url:"https://github.com/udiweinstein/Hebrew-RTL-Fix",shot:"img/hebrew-rtl-fix.png"},
+ {n:"דוח הגשות וציונים",h:210,pf:["דפדפן"],d:"דף אינטרנט שמפיק דוח הגשות וציונים מקובץ CSV: טבלה, סינונים וגרף לאורך זמן. הכול רץ בדפדפן, והנתונים לא נשלחים לשום שרת.",repo:"https://github.com/udiweinstein/stacks",url:"https://udiweinstein.github.io/stacks/",cta:"פתיחה"},
  {n:"ReframeLite",h:200,pf:["Android"],d:"גרסת אנדרואיד רזה לווידאו 360°: תמיד לאורך, סימון התחלה וסוף, מעקב וייצוא.",repo:"https://github.com/udiweinstein/ReframeLite",url:"https://github.com/udiweinstein/ReframeLite/releases/latest/download/ReframeLite.apk"},
  {n:"FlickKick",h:120,pf:["Android"],d:"משחק בעיטות לשער בהצלפת אצבע, עם מעקב ידיים במצלמה.",repo:"https://github.com/udiweinstein/FlickKick",url:"https://github.com/udiweinstein/FlickKick/releases/latest"},
  {n:"TanBalance",h:340,pf:["Android"],d:"אפליקציית דיקור: גוף תלת-ממדי, נוגעים בנקודת הכאב ומקבלים הצעות לפי שיטת ד״ר טאן.",repo:"https://github.com/udiweinstein/TanBalance",url:"https://github.com/udiweinstein/TanBalance/releases/latest"},
@@ -126,7 +127,7 @@ function art(p){
 }
 const win=p=>`<div class="win"><div class="bar"><i></i><i></i><i></i></div>${art(p)}</div>`;
 const btn=p=>{
-  const dl=p.url?`<a class="btn" href="${p.url}">הורדה</a>`:`<span class="btn off">בקרוב</span>`;
+  const dl=p.url?`<a class="btn" href="${p.url}">${p.cta||"הורדה"}</a>`:`<span class="btn off">בקרוב</span>`;
   const pg=p.repo?`<a class="btn ghost" href="${p.repo}">דף הפרויקט</a>`:"";
   const ex=p.extra?`<a class="btn ghost" href="${p.extra.repo}">${p.extra.t}: דף הפרויקט</a><a class="btn" href="${p.extra.url}">${p.extra.t}: הורדה</a>`:"";
   return `<div class="actions">${dl}${pg}${ex}</div>`;
